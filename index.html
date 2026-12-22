@@ -1,86 +1,74 @@
-<!doctype html><html lang="en" dir="ltr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Amr &amp; Nour | Wedding Invitation</title>
-<meta property="og:title" content="Amr &amp; Nour | Wedding Invitation"><meta property="og:description" content="Friday, 19 March 2027 at Pyramids Palace, Giza"><meta property="og:image" content="preview.png">
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Amr &amp; Nour | Wedding Invitation</title>
+<meta property="og:title" content="Amr &amp; Nour | Wedding Invitation"><meta property="og:description" content="Friday, 19 March 2027 at Pyramids Palace, Giza"><meta property="og:image" content="preview.jpg">
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Aref+Ruqaa&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet">
 <style>
-:root{--ink:#613c49;--cream:#fbf2e6}*{box-sizing:border-box}body{margin:0;font-family:Georgia,'Times New Roman',serif;color:var(--ink);text-align:center;background:#f8e8dc}
-#sky,#env{position:fixed;inset:0;width:100%;height:100%}#sky{z-index:-1}
-section{min-height:100vh;display:grid;place-items:center;padding:60px 20px;position:relative}
-.card{background:#fbf2e6ee;border-radius:200px 200px 18px 18px;padding:90px 24px 40px;width:min(100%,430px);box-shadow:0 0 0 6px #fbf2e655,0 20px 50px #3b243055}
-h1{font-size:clamp(48px,13vw,76px);font-weight:400;margin:10px 0}h2{font-weight:400;font-size:36px;margin:8px 0}p{line-height:1.6}
-button,.btn{font:inherit;background:var(--ink);color:var(--cream);border:0;border-radius:30px;padding:13px 24px;margin:6px;cursor:pointer;display:inline-block;text-decoration:none}
-input,select,textarea{font:inherit;width:100%;padding:12px;margin:6px 0;border:1px solid #a98c87;border-radius:8px;background:#fffaf4}
-#lang{position:fixed;top:12px;inset-inline-end:12px;z-index:6}
-#env{z-index:5;background:#dce3d1;display:grid;place-content:center;justify-items:center;transition:opacity 1s,visibility 1s}#env.open{opacity:0;visibility:hidden}
-#seal{width:130px;height:130px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#b9687a,#7b3547);box-shadow:0 0 0 8px #8e4356,0 14px 30px #0004;font-size:30px}
-.fl{position:absolute;bottom:0;width:min(34vw,280px);height:min(42vw,350px);background:url(flowers.svg) left bottom/250% auto no-repeat;pointer-events:none}.fl.r{right:0;background-position:right bottom}
-.count{display:flex;justify-content:center;gap:18px;font-size:13px}.count b{display:block;font-size:30px;font-weight:400}
-/* layout fixes */
-#sky{overflow:visible}
-h1{font-size:clamp(38px,12vw,68px);white-space:nowrap}
-.card{position:relative;z-index:2;padding-top:64px}
-.fl{left:0;z-index:1;width:min(28vw,280px);height:min(35vw,350px);-webkit-mask-image:linear-gradient(transparent,#000 30%);mask-image:linear-gradient(transparent,#000 30%)}
-.fl.r{left:auto;right:0}
-section{padding-bottom:110px}
-</style><style>
-/* extravaganza */
-#fx{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:4}#env{z-index:7;background:radial-gradient(circle,#7b3547,#2a1530);color:#f6dfa4;overflow:hidden;perspective:900px}
-#env::before{content:"";position:absolute;inset:-60%;background:repeating-conic-gradient(#f6dfa41c 0 8deg,transparent 0 16deg);animation:spin 30s linear infinite}
-#env>*{position:relative}#env h2{font-size:clamp(36px,10vw,64px);margin:0}
-.letter{width:min(80vw,340px);height:220px;margin:26px auto;background:#f3dfc4;border-radius:10px;display:grid;place-items:center;box-shadow:0 30px 60px #0007}
-.letter::before{content:"";position:absolute;inset:0 0 auto;height:62%;background:#e8cba6;clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top;transition:transform .9s}
-#env.go .letter::before{transform:rotateX(180deg)}#env.go #seal{animation:burst .7s forwards}
-#seal{position:relative;background:radial-gradient(circle at 35% 30%,#f9e3a1,#b8862f);box-shadow:0 0 0 8px #c99a45,0 0 40px #f6dfa4;color:#5a2638;animation:beat 1.3s infinite}
-h1{background:linear-gradient(100deg,#613c49 30%,#d4a24c 45%,#fff0b8 50%,#d4a24c 55%,#613c49 70%);background-size:250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 3.5s linear infinite;line-height:1.3}
-.card{border:2px solid #d4a24c;opacity:0;transform:translateY(90px) rotateX(35deg) scale(.8);transition:opacity 1s,transform 1.2s cubic-bezier(.2,1.5,.4,1)}.card.in{opacity:1;transform:none}
-.fl{transform-origin:bottom left;animation:sway 4s ease-in-out infinite alternate}.fl.r{transform-origin:bottom right;animation-delay:-2s}
-button,.btn{transition:transform .25s,box-shadow .25s}button:not(#seal):hover,.btn:hover{transform:scale(1.08);box-shadow:0 0 24px #f2c464}
-#caravan{position:fixed;bottom:3vh;left:0;font-size:34px;white-space:nowrap;z-index:0;pointer-events:none;animation:walk 28s linear infinite}#caravan span{display:inline-block;margin-right:14px;animation:bob .6s ease-in-out infinite alternate}
-@keyframes spin{to{transform:rotate(1turn)}}@keyframes beat{50%{transform:scale(1.12)}}@keyframes burst{to{transform:scale(3) rotate(200deg);opacity:0}}
-@keyframes shine{from{background-position:100% 0}to{background-position:-150% 0}}@keyframes sway{from{transform:rotate(-3deg)}to{transform:rotate(4deg) scale(1.05)}}
-@keyframes walk{from{transform:translateX(100vw)}to{transform:translateX(-100%)}}@keyframes bob{to{transform:translateY(-5px)}}
-@media(prefers-reduced-motion:reduce){*,*::before{animation:none!important;transition:none!important}#fx{display:none}}
+:root{--wine:#7f3b46;--ink:#46493a;--paper:#f4e8d9;--gold:#b8893a;--s:'Cormorant Garamond',Georgia,serif;--n:'Cormorant Garamond',Georgia,serif}
+[lang=ar]{--s:Amiri,serif;--n:'Aref Ruqaa',Amiri,serif}
+*{box-sizing:border-box}body{margin:0;background:#2b2038;color:var(--ink);font-family:var(--s);text-align:center}
+button,.btn,input,select,textarea{font:inherit}button,.btn{cursor:pointer;border:1px solid var(--wine);border-radius:40px;background:var(--wine);color:#fff8ed;padding:.6em 1.4em;text-decoration:none;display:inline-block}
+.btn.o,button.o{background:#f8eddfdd;color:var(--wine)}:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.art{container-type:inline-size;position:relative;max-width:600px;margin:auto;background:var(--paper)}.art>img{display:block;width:100%}
+.t{position:absolute;left:12%;width:76%;margin:0;font-size:3.1cqw;line-height:1.35;opacity:0;clip-path:inset(-20% 50%);transition:opacity 1s,clip-path 1.6s}
+.t.in{opacity:1;clip-path:inset(-30% -5%)}.big{font:600 10cqw/1.05 var(--n);color:var(--wine)}.h{font-size:4.6cqw;color:var(--wine)}
+[lang=ar] .t{font-size:3.6cqw}[lang=ar] .big{font-size:11cqw}[lang=ar] .h{font-size:5cqw}
+.t .btn,.t button{font-size:2.8cqw;margin:0 .3em}
+#count{display:flex;justify-content:center;direction:ltr}#count div{width:21%;border-inline-start:1px solid #7f3b4655;font-style:italic}#count div:first-child{border:0}#count b{display:block;font:500 7cqw/1 var(--n);font-style:normal;color:var(--wine)}
+#lang{position:fixed;top:calc(10px + env(safe-area-inset-top));right:10px;z-index:20}
+#fx{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:5}
+.night{height:70vh;display:grid;place-content:center;color:#f8e3b0;font:500 2.4rem var(--n);background:linear-gradient(#f4e8d9,#c9828a 18%,#2b2038 60%)}
+#intro,.door,.flap{position:fixed;inset:0}#intro{z-index:10;overflow:hidden;perspective:1200px}
+.door{width:50%;background:url(art.jpg) left top/200% 100%;transition:transform 2.4s cubic-bezier(.7,0,.2,1)}.door.r{left:50%;background-position:right top}
+.flap{background:#e7bcb7;transition:transform 1.4s cubic-bezier(.6,0,.3,1),opacity .6s .8s;filter:drop-shadow(0 4px 10px #6b343c40)}
+.a{clip-path:polygon(0 0,50% 50%,0 100%)}.b{clip-path:polygon(100% 0,50% 50%,100% 100%);background:#e4b5b1}.c{clip-path:polygon(0 100%,50% 45%,100% 100%);background:#ebc4be}.d{clip-path:polygon(0 0,100% 0,50% 54%);background:#efcbc4;transform-origin:top}
+#seal{position:fixed;left:50%;top:54%;translate:-50% -50%;width:128px;height:128px;border-radius:46% 54% 50% 50%;border:0;background:radial-gradient(circle at 35% 30%,#fbe7ae,#b8893a);color:#6b2f3b;font:600 2rem var(--n);box-shadow:inset 0 0 0 9px #d9b160,0 10px 26px #5a2a3066;animation:beat 1.6s infinite;transition:.6s}
+.hint{position:fixed;left:0;right:0;bottom:12%;font-size:1.5rem;color:var(--wine)}@keyframes beat{50%{scale:1.08}}
+.go .a{transform:translateX(-100%)}.go .b{transform:translateX(100%)}.go .c{transform:translateY(100%)}.go .d{transform:rotateX(150deg);opacity:0}.go #seal{opacity:0;scale:2.2;animation:none}.go .hint{display:none}
+.part .door{transform:translateX(-101%)}.part .door.r{transform:translateX(101%)}
+dialog{border:2px solid var(--gold);border-radius:24px;background:var(--paper);width:min(92vw,400px);color:var(--ink);font-size:1.15rem}dialog::backdrop{background:#2b2038aa}
+input,select,textarea{width:100%;margin:5px 0;padding:11px;border:1px solid #a98c87;border-radius:10px;background:#fffaf2;font-size:16px}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}#fx{display:none}}
 </style></head><body>
-<button id="lang" type="button">العربية</button>
-<div id="env"><h2 data-ar="لديكم دعوة">You’re invited</h2><div class="letter"><button id="seal" type="button" aria-label="Open invitation">A &amp; N</button></div><p data-ar="اضغطوا على الختم للفتح">Tap the seal to open</p></div>
-<svg id="sky" viewBox="0 0 400 800" preserveAspectRatio="xMidYMax meet" aria-hidden="true"><rect id="bg" x="-3000" y="-2000" width="6400" height="4800" fill="#f8e8dc"/><g id="stars" fill="#fff" opacity="0"></g><circle id="sun" cx="270" cy="360" r="55" fill="#eaa993"/><path d="M-20 700L75 535L185 700Z M225 700L325 555L430 700Z" fill="#c4916f"/><path d="M50 730L200 470L355 730Z" fill="#d6a77f"/><path d="M200 470L245 730H355Z" fill="#a8745c"/><path d="M-3000 705L0 700Q200 660 400 705L3400 705V2800H-3000Z" fill="#c9b98f"/></svg>
-<div id="caravan" aria-hidden="true"><span>🐪</span><span>🐪</span><span>🐪</span></div><canvas id="fx" aria-hidden="true"></canvas><main>
-<section><div class="card"><p data-ar="بمشاركة العائلتين">Together with their families</p><h1 data-ar="عمرو و نور">Amr &amp; Nour</h1><p data-ar="يتشرفان بدعوتكم لحضور حفل زفافهما">invite you to celebrate their wedding</p><p>↓</p></div><i class="fl"></i><i class="fl r"></i></section>
-<section><div class="card"><h2 data-ar="الجمعة ١٩ مارس ٢٠٢٧">Friday, 19 March 2027</h2><p data-ar="من ٥ مساءً حتى منتصف الليل، بتوقيت القاهرة">5:00 PM to midnight, Cairo time</p><div class="count" id="count" dir="ltr"></div><br><button id="cal" type="button" data-ar="أضيفوا الموعد إلى التقويم">Add to calendar</button></div></section>
-<section><div class="card"><h2 data-ar="قصر الأهرامات">Pyramids Palace</h2><p data-ar="الجيزة، مصر">Giza, Egypt</p><a class="btn" href="https://share.google/H0OB2DHPEURtV1NeE" target="_blank" rel="noopener" data-ar="الاتجاهات">Get directions</a></div></section>
-<section><form class="card" id="f"><h2 data-ar="تأكيد الحضور">RSVP</h2><input name="name" required data-ar="الاسم بالكامل" placeholder="Your full name"><select name="attendance" required><option value="" data-ar="هل ستحضرون؟">Will you attend?</option><option value="Yes" data-ar="بكل سرور">Joyfully attending</option><option value="No" data-ar="نعتذر عن الحضور">Sorry, I can’t attend</option></select><input name="guests" type="number" min="0" max="10" data-ar="عدد الحضور (بمن فيهم أنتم)" placeholder="How many, including you?"><textarea name="message" rows="3" data-ar="رسالة للعروسين" placeholder="A message for the couple"></textarea><button data-ar="إرسال">Send RSVP</button><p id="st" role="status"></p></form><i class="fl"></i><i class="fl r"></i></section>
-</main>
+<button id="lang" class="o" type="button">العربية</button>
+<div id="intro"><div class="door"></div><div class="door r"></div><div class="flap a"></div><div class="flap b"></div><div class="flap c"></div><div class="flap d"></div>
+<button id="seal" type="button" aria-label="Open invitation">A&amp;N</button><div class="hint" data-ar="اضغطوا على الختم">Tap the seal to open</div></div>
+<canvas id="fx" aria-hidden="true"></canvas>
+<main><div class="art"><img src="art.jpg" alt="Pink flowers, lanterns, the Giza pyramids and Pyramids Palace">
+<p class="t" style="top:11.3%" data-ar="بمشاركة العائلتين<br>نتشرف بدعوتكم لحضور حفل زفافنا">Together with their families,<br>we invite you to celebrate our wedding</p>
+<h1 class="t big" style="top:17.2%" data-ar="عمرو<br>و<br>نور">AMR<br>&amp;<br>NOUR</h1>
+<p class="t h" style="top:46%" data-ar="يوم فرحنا بعد">Our wedding day is in…</p>
+<div class="t" style="top:49.7%" id="count"></div>
+<p class="t" style="top:55.1%" data-ar="الجمعة ١٩ مارس ٢٠٢٧، من ٥ مساءً حتى منتصف الليل">Friday, 19 March 2027, 5:00 PM to 12:00 AM</p>
+<p class="t" style="top:62.2%" data-ar="مكان الحفل">Our venue</p>
+<h2 class="t h" style="top:64.2%" data-ar="قصر الأهرامات">PYRAMIDS PALACE</h2>
+<p class="t" style="top:67.6%"><a class="btn o" target="_blank" rel="noopener" href="https://share.google/H0OB2DHPEURtV1NeE" data-ar="الاتجاهات">Get directions</a><button class="o" id="cal" type="button" data-ar="أضيفوا للتقويم">Add to calendar</button></p>
+<h2 class="t h" style="top:79%" data-ar="تأكيد الحضور">RSVP</h2>
+<p class="t" style="top:81.7%" data-ar="نرجو تأكيد حضوركم">Kindly confirm your attendance</p>
+<p class="t" style="top:86%"><button id="openr" type="button" style="font-size:4cqw" data-ar="أكدوا حضوركم">Reply to the invitation</button></p>
+</div><div class="night" data-ar="في انتظاركم">We can’t wait to see you</div></main>
+<dialog id="dlg"><form id="f"><h2 data-ar="تأكيد الحضور">RSVP</h2>
+<input name="name" required maxlength="120" data-ar="الاسم بالكامل" placeholder="Your full name">
+<select name="attendance" required><option value="" data-ar="هل ستحضرون؟">Will you attend?</option><option value="Yes" data-ar="بكل سرور">Joyfully attending</option><option value="No" data-ar="نعتذر عن الحضور">Sorry, I can’t attend</option></select>
+<input name="guests" type="number" min="0" max="10" data-ar="عدد الحضور (بمن فيهم أنتم)" placeholder="How many, including you?">
+<textarea name="message" rows="3" data-ar="رسالة للعروسين" placeholder="A message for the couple"></textarea>
+<button data-ar="إرسال الرد">Send RSVP</button> <button class="o" type="button" onclick="dlg.close()" data-ar="إغلاق">Close</button><p id="st" role="status"></p></form></dialog>
 <script>
-const KEY='fc79e52d-e60b-4aff-9d6d-9fdf980f242e';
-const $=id=>document.getElementById(id);let ar=false;
-$('seal').onclick=()=>$('env').classList.add('open');
-$('lang').onclick=()=>{ar=!ar;document.documentElement.lang=ar?'ar':'en';document.documentElement.dir=ar?'rtl':'ltr';$('lang').textContent=ar?'English':'العربية';
-document.querySelectorAll('[data-ar]').forEach(e=>{const p='placeholder' in e&&e.placeholder,k=p?'placeholder':'textContent';e.dataset.en??=e[k];e[k]=ar?e.dataset.ar:e.dataset.en});tick()};
-for(let i=0;i<60;i++){const c=document.createElementNS('http://www.w3.org/2000/svg','circle');c.setAttribute('cx',(i*137)%1200-400);c.setAttribute('cy',(i*89)%430);c.setAttribute('r',i%3?1:1.8);$('stars').append(c)}
-const mix=(a,b,t)=>'rgb('+a.map((v,i)=>v+(b[i]-v)*t)+')';
-function sky(){const t=Math.min(1,scrollY/(document.body.scrollHeight-innerHeight||1));$('bg').setAttribute('fill',t<.5?mix([248,232,220],[226,146,130],t*2):mix([226,146,130],[38,34,70],t*2-1));$('sun').setAttribute('cy',360+t*400);$('stars').setAttribute('opacity',Math.max(0,t*2-1))}
-function fit(){$('sky').setAttribute('viewBox',innerWidth>innerHeight?'-200 320 800 480':'0 0 400 800')}
-addEventListener('resize',fit);fit();addEventListener('scroll',sky);sky();
-function tick(){const s=Math.max(0,(Date.parse('2027-03-19T17:00:00+02:00')-Date.now())/1000|0),n=ar?['يوم','ساعة','دقيقة','ثانية']:['days','hours','minutes','seconds'];$('count').innerHTML=[s/86400,s/3600%24,s/60%60,s%60].map((v,i)=>`<div><b>${v|0}</b>${n[i]}</div>`).join('')}
-tick();setInterval(tick,1000);
-$('cal').onclick=()=>{const a=document.createElement('a');a.href='data:text/calendar;charset=utf-8,'+encodeURIComponent(['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//AmrNour//EN','BEGIN:VEVENT','UID:amr-nour-2027','DTSTAMP:20261222T000000Z','DTSTART:20270319T150000Z','DTEND:20270319T220000Z','SUMMARY:Amr & Nour Wedding','LOCATION:Pyramids Palace\\, Giza\\, Egypt','END:VEVENT','END:VCALENDAR'].join('\r\n'));a.download='amr-nour-wedding.ics';a.click()};
-$('f').onsubmit=async e=>{e.preventDefault();const b=e.target.querySelector('button'),st=$('st');b.disabled=true;st.textContent='…';try{const r=await fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({access_key:KEY,subject:'Wedding RSVP',...Object.fromEntries(new FormData(e.target))})});if(!(await r.json()).success)throw 0;e.target.reset();st.textContent=ar?'شكرًا! تم إرسال ردكم.':'Thank you! Your RSVP has been sent.'}catch{st.textContent=ar?'تعذر الإرسال. حاولوا لاحقًا.':'Your RSVP could not be sent. Please try again later.'}b.disabled=false};
-</script><script>
-(()=>{const calm=matchMedia('(prefers-reduced-motion: reduce)').matches,env=document.getElementById('env'),c=document.getElementById('fx'),x=c.getContext('2d');
-const io=new IntersectionObserver(l=>l.forEach(e=>e.target.classList.toggle('in',e.isIntersecting)),{threshold:.15});
-const reveal=()=>document.querySelectorAll('.card').forEach(e=>io.observe(e));
-const R=(a,b)=>a+Math.random()*(b-a),col=['#ffd36e','#ff8fa3','#fff1c1','#9be7c4','#c9a7ff'];let W,H,sparks=[],petals=[],lamps=[],shoot=null,open=false;
-const size=()=>{W=c.width=innerWidth;H=c.height=innerHeight};size();addEventListener('resize',size);
-function boom(px,py){if(calm)return;const k=col[Math.random()*col.length|0];for(let i=0;i<70;i++){const a=R(0,6.29),v=R(1,7);sparks.push({x:px,y:py,dx:Math.cos(a)*v,dy:Math.sin(a)*v,l:1,k:i%5?k:'#fff'})}}
-function show(n){for(let i=0;i<n;i++)setTimeout(()=>boom(R(.1,.9)*W,R(.08,.5)*H),i*280)}
-document.getElementById('seal').onclick=()=>{if(env.classList.contains('go'))return;env.classList.add('go');setTimeout(()=>{env.classList.add('open');open=true;reveal();show(7)},calm?0:900)};
-for(let i=0;i<34;i++)petals.push({x:R(0,1),y:R(-1,0),s:R(5,11),v:R(.6,1.8),p:R(0,6),k:['#d99095','#f2c8bf','#c98591','#f7e4d3'][i%4]});
-for(let i=0;i<14;i++)lamps.push({x:R(0,1),y:R(0,1.4),s:R(8,18),v:R(.3,.9),p:R(0,6)});
-addEventListener('pointerdown',e=>{if(open&&!e.target.closest('input,select,textarea,button,a'))boom(e.clientX,e.clientY)});
-new MutationObserver(()=>{if(/Thank|شكر/.test(document.getElementById('st').textContent))show(12)}).observe(document.getElementById('st'),{childList:true});
-let n=0;function frame(t){x.clearRect(0,0,W,H);const night=Math.max(0,scrollY/(document.body.scrollHeight-H||1)*2-1);
-if(night>0){x.globalAlpha=night;for(const l of lamps){l.y-=l.v/H;if(l.y<-.1)l.y=1.1;const px=l.x*W+Math.sin(t/900+l.p)*20,py=l.y*H;x.shadowColor='#ffb347';x.shadowBlur=25;x.fillStyle='#ffc46b';x.beginPath();x.roundRect(px-l.s/2,py-l.s*.7,l.s,l.s*1.4,l.s*.4);x.fill()}x.shadowBlur=0;
-if(!shoot&&Math.random()<.012)shoot={x:R(.3,1)*W,y:R(0,.3)*H,l:1};if(shoot){x.strokeStyle='#fff';x.lineWidth=2;x.globalAlpha=shoot.l*night;x.beginPath();x.moveTo(shoot.x,shoot.y);x.lineTo(shoot.x+90,shoot.y-40);x.stroke();shoot.x-=14;shoot.y+=6;if((shoot.l-=.025)<0)shoot=null}
-if(open&&++n%90==0)boom(R(.1,.9)*W,R(.05,.35)*H)}
-x.globalAlpha=.85;for(const p of petals){p.y+=p.v/H;if(p.y>1.05)p.y=-.05;x.fillStyle=p.k;x.beginPath();x.ellipse(p.x*W+Math.sin(t/700+p.p)*35,p.y*H,p.s,p.s*.55,t/600+p.p,0,7);x.fill()}
-sparks=sparks.filter(s=>s.l>0);for(const s of sparks){s.x+=s.dx;s.y+=s.dy;s.dy+=.07;s.dx*=.98;s.l-=.014;x.globalAlpha=Math.max(0,s.l);x.fillStyle=s.k;x.beginPath();x.arc(s.x,s.y,2.6,0,7);x.fill()}
-x.globalAlpha=1;requestAnimationFrame(frame)}if(!calm)requestAnimationFrame(frame)})();
+const $=i=>document.getElementById(i),calm=matchMedia('(prefers-reduced-motion: reduce)').matches;let ar=false,open=false;
+const io=new IntersectionObserver(l=>l.forEach(e=>e.isIntersecting&&e.target.classList.add('in')));
+document.body.style.overflow='hidden';
+$('seal').onclick=()=>{const i=$('intro');i.classList.add('go');setTimeout(()=>i.classList.add('part'),calm?0:1500);setTimeout(()=>{i.remove();document.body.style.overflow='';open=true;document.querySelectorAll('.t').forEach((e,n)=>{e.style.transitionDelay=(n<2?n*.7:0)+'s';io.observe(e)});for(let n=0;n<6;n++)setTimeout(boom,n*300)},calm?0:3900)};
+$('lang').onclick=()=>{ar=!ar;const h=document.documentElement;h.lang=ar?'ar':'en';h.dir=ar?'rtl':'ltr';$('lang').textContent=ar?'English':'العربية';document.querySelectorAll('[data-ar]').forEach(e=>{const k=e.placeholder!==undefined?'placeholder':'innerHTML';e.dataset.en??=e[k];e[k]=ar?e.dataset.ar:e.dataset.en});tick()};
+function tick(){const s=Math.max(0,(Date.parse('2027-03-19T17:00:00+02:00')-Date.now())/1000|0),n=ar?['يوم','ساعة','دقيقة','ثانية']:['Days','Hours','Minutes','Seconds'];$('count').innerHTML=[s/86400,s/3600%24,s/60%60,s%60].map((v,i)=>`<div><b>${v|0}</b>${n[i]}</div>`).join('')}tick();setInterval(tick,1000);
+$('cal').onclick=()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//AmrNour//EN','BEGIN:VEVENT','UID:amr-nour-2027','DTSTAMP:20261222T000000Z','DTSTART:20270319T150000Z','DTEND:20270319T220000Z','SUMMARY:Amr & Nour Wedding','LOCATION:Pyramids Palace\\, Giza\\, Egypt','END:VEVENT','END:VCALENDAR'].join('\r\n')],{type:'text/calendar'}));a.download='amr-nour-wedding.ics';a.click()};
+$('openr').onclick=()=>$('dlg').showModal();
+$('f').onsubmit=async e=>{e.preventDefault();const b=e.target.querySelector('button'),st=$('st');b.disabled=true;st.textContent='…';try{const r=await fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({access_key:'fc79e52d-e60b-4aff-9d6d-9fdf980f242e',subject:'Wedding RSVP: Amr & Nour',...Object.fromEntries(new FormData(e.target))})});if(!(await r.json()).success)throw 0;e.target.reset();st.textContent=ar?'شكرًا! تم إرسال ردكم.':'Thank you! Your RSVP has been sent.';for(let n=0;n<10;n++)setTimeout(boom,n*250)}catch{st.textContent=ar?'تعذر الإرسال. حاولوا مرة أخرى.':'Your RSVP didn’t send. Please try again.'}b.disabled=false};
+const c=$('fx'),x=c.getContext('2d'),R=(a,b)=>a+Math.random()*(b-a);let W,H,S=[];const size=()=>{W=c.width=innerWidth;H=c.height=innerHeight};size();addEventListener('resize',size);
+function boom(px,py){if(calm)return;px??=R(.1,.9)*W;py??=R(.1,.5)*H;const k=['#d4a24c','#e0607a','#ffd36e','#8b4650'][R(0,4)|0];for(let i=0;i<60;i++){const a=R(0,6.29),v=R(1,6);S.push({x:px,y:py,dx:Math.cos(a)*v,dy:Math.sin(a)*v,l:1,k})}}
+addEventListener('pointerdown',e=>{if(open&&!e.target.closest('button,a,input,select,textarea,dialog'))boom(e.clientX,e.clientY)});
+const P=[...Array(26)].map((_,i)=>({x:R(0,1),y:R(0,1),s:R(4,9),v:R(.5,1.5),p:R(0,6),k:['#d99095','#f2c8bf','#c98591'][i%3]})),L=[...Array(10)].map(()=>({x:R(0,1),y:R(0,1),s:R(10,20),v:R(.3,.8)}));
+let n=0;function frame(t){x.clearRect(0,0,W,H);const night=scrollY+H>document.body.scrollHeight-H*.4;
+for(const p of P){p.y=(p.y+p.v/H)%1.05;x.globalAlpha=.8;x.fillStyle=p.k;x.beginPath();x.ellipse(p.x*W+Math.sin(t/700+p.p)*30,p.y*H,p.s,p.s*.55,t/600+p.p,0,7);x.fill()}
+if(night){x.shadowColor='#ffb347';x.shadowBlur=22;x.fillStyle='#ffc46b';for(const l of L){l.y-=l.v/H;if(l.y<-.1)l.y=1.1;x.fillRect(l.x*W,l.y*H,l.s,l.s*1.4)}x.shadowBlur=0;if(open&&++n%55==0)boom()}
+S=S.filter(s=>s.l>0);for(const s of S){s.x+=s.dx;s.y+=s.dy;s.dy+=.06;s.dx*=.98;s.l-=.015;x.globalAlpha=Math.max(0,s.l);x.fillStyle=s.k;x.beginPath();x.arc(s.x,s.y,2.5,0,7);x.fill()}
+requestAnimationFrame(frame)}if(!calm)requestAnimationFrame(frame);
 </script></body></html>
