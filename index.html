@@ -20,11 +20,29 @@ h1{font-size:clamp(38px,12vw,68px);white-space:nowrap}
 .fl{left:0;z-index:1;width:min(28vw,280px);height:min(35vw,350px);-webkit-mask-image:linear-gradient(transparent,#000 30%);mask-image:linear-gradient(transparent,#000 30%)}
 .fl.r{left:auto;right:0}
 section{padding-bottom:110px}
+</style><style>
+/* extravaganza */
+#fx{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:4}#env{z-index:7;background:radial-gradient(circle,#7b3547,#2a1530);color:#f6dfa4;overflow:hidden;perspective:900px}
+#env::before{content:"";position:absolute;inset:-60%;background:repeating-conic-gradient(#f6dfa41c 0 8deg,transparent 0 16deg);animation:spin 30s linear infinite}
+#env>*{position:relative}#env h2{font-size:clamp(36px,10vw,64px);margin:0}
+.letter{width:min(80vw,340px);height:220px;margin:26px auto;background:#f3dfc4;border-radius:10px;display:grid;place-items:center;box-shadow:0 30px 60px #0007}
+.letter::before{content:"";position:absolute;inset:0 0 auto;height:62%;background:#e8cba6;clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top;transition:transform .9s}
+#env.go .letter::before{transform:rotateX(180deg)}#env.go #seal{animation:burst .7s forwards}
+#seal{position:relative;background:radial-gradient(circle at 35% 30%,#f9e3a1,#b8862f);box-shadow:0 0 0 8px #c99a45,0 0 40px #f6dfa4;color:#5a2638;animation:beat 1.3s infinite}
+h1{background:linear-gradient(100deg,#613c49 30%,#d4a24c 45%,#fff0b8 50%,#d4a24c 55%,#613c49 70%);background-size:250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 3.5s linear infinite;line-height:1.3}
+.card{border:2px solid #d4a24c;opacity:0;transform:translateY(90px) rotateX(35deg) scale(.8);transition:opacity 1s,transform 1.2s cubic-bezier(.2,1.5,.4,1)}.card.in{opacity:1;transform:none}
+.fl{transform-origin:bottom left;animation:sway 4s ease-in-out infinite alternate}.fl.r{transform-origin:bottom right;animation-delay:-2s}
+button,.btn{transition:transform .25s,box-shadow .25s}button:not(#seal):hover,.btn:hover{transform:scale(1.08);box-shadow:0 0 24px #f2c464}
+#caravan{position:fixed;bottom:3vh;left:0;font-size:34px;white-space:nowrap;z-index:0;pointer-events:none;animation:walk 28s linear infinite}#caravan span{display:inline-block;margin-right:14px;animation:bob .6s ease-in-out infinite alternate}
+@keyframes spin{to{transform:rotate(1turn)}}@keyframes beat{50%{transform:scale(1.12)}}@keyframes burst{to{transform:scale(3) rotate(200deg);opacity:0}}
+@keyframes shine{from{background-position:100% 0}to{background-position:-150% 0}}@keyframes sway{from{transform:rotate(-3deg)}to{transform:rotate(4deg) scale(1.05)}}
+@keyframes walk{from{transform:translateX(100vw)}to{transform:translateX(-100%)}}@keyframes bob{to{transform:translateY(-5px)}}
+@media(prefers-reduced-motion:reduce){*,*::before{animation:none!important;transition:none!important}#fx{display:none}}
 </style></head><body>
 <button id="lang" type="button">العربية</button>
-<div id="env"><h2 data-ar="لديكم دعوة">You’re invited</h2><button id="seal" type="button" aria-label="Open invitation">A &amp; N</button><p data-ar="اضغطوا على الختم للفتح">Tap the seal to open</p></div>
+<div id="env"><h2 data-ar="لديكم دعوة">You’re invited</h2><div class="letter"><button id="seal" type="button" aria-label="Open invitation">A &amp; N</button></div><p data-ar="اضغطوا على الختم للفتح">Tap the seal to open</p></div>
 <svg id="sky" viewBox="0 0 400 800" preserveAspectRatio="xMidYMax meet" aria-hidden="true"><rect id="bg" x="-3000" y="-2000" width="6400" height="4800" fill="#f8e8dc"/><g id="stars" fill="#fff" opacity="0"></g><circle id="sun" cx="270" cy="360" r="55" fill="#eaa993"/><path d="M-20 700L75 535L185 700Z M225 700L325 555L430 700Z" fill="#c4916f"/><path d="M50 730L200 470L355 730Z" fill="#d6a77f"/><path d="M200 470L245 730H355Z" fill="#a8745c"/><path d="M-3000 705L0 700Q200 660 400 705L3400 705V2800H-3000Z" fill="#c9b98f"/></svg>
-<main>
+<div id="caravan" aria-hidden="true"><span>🐪</span><span>🐪</span><span>🐪</span></div><canvas id="fx" aria-hidden="true"></canvas><main>
 <section><div class="card"><p data-ar="بمشاركة العائلتين">Together with their families</p><h1 data-ar="عمرو و نور">Amr &amp; Nour</h1><p data-ar="يتشرفان بدعوتكم لحضور حفل زفافهما">invite you to celebrate their wedding</p><p>↓</p></div><i class="fl"></i><i class="fl r"></i></section>
 <section><div class="card"><h2 data-ar="الجمعة ١٩ مارس ٢٠٢٧">Friday, 19 March 2027</h2><p data-ar="من ٥ مساءً حتى منتصف الليل، بتوقيت القاهرة">5:00 PM to midnight, Cairo time</p><div class="count" id="count" dir="ltr"></div><br><button id="cal" type="button" data-ar="أضيفوا الموعد إلى التقويم">Add to calendar</button></div></section>
 <section><div class="card"><h2 data-ar="قصر الأهرامات">Pyramids Palace</h2><p data-ar="الجيزة، مصر">Giza, Egypt</p><a class="btn" href="https://share.google/H0OB2DHPEURtV1NeE" target="_blank" rel="noopener" data-ar="الاتجاهات">Get directions</a></div></section>
@@ -45,4 +63,24 @@ function tick(){const s=Math.max(0,(Date.parse('2027-03-19T17:00:00+02:00')-Date
 tick();setInterval(tick,1000);
 $('cal').onclick=()=>{const a=document.createElement('a');a.href='data:text/calendar;charset=utf-8,'+encodeURIComponent(['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//AmrNour//EN','BEGIN:VEVENT','UID:amr-nour-2027','DTSTAMP:20261222T000000Z','DTSTART:20270319T150000Z','DTEND:20270319T220000Z','SUMMARY:Amr & Nour Wedding','LOCATION:Pyramids Palace\\, Giza\\, Egypt','END:VEVENT','END:VCALENDAR'].join('\r\n'));a.download='amr-nour-wedding.ics';a.click()};
 $('f').onsubmit=async e=>{e.preventDefault();const b=e.target.querySelector('button'),st=$('st');b.disabled=true;st.textContent='…';try{const r=await fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({access_key:KEY,subject:'Wedding RSVP',...Object.fromEntries(new FormData(e.target))})});if(!(await r.json()).success)throw 0;e.target.reset();st.textContent=ar?'شكرًا! تم إرسال ردكم.':'Thank you! Your RSVP has been sent.'}catch{st.textContent=ar?'تعذر الإرسال. حاولوا لاحقًا.':'Your RSVP could not be sent. Please try again later.'}b.disabled=false};
+</script><script>
+(()=>{const calm=matchMedia('(prefers-reduced-motion: reduce)').matches,env=document.getElementById('env'),c=document.getElementById('fx'),x=c.getContext('2d');
+const io=new IntersectionObserver(l=>l.forEach(e=>e.target.classList.toggle('in',e.isIntersecting)),{threshold:.15});
+const reveal=()=>document.querySelectorAll('.card').forEach(e=>io.observe(e));
+const R=(a,b)=>a+Math.random()*(b-a),col=['#ffd36e','#ff8fa3','#fff1c1','#9be7c4','#c9a7ff'];let W,H,sparks=[],petals=[],lamps=[],shoot=null,open=false;
+const size=()=>{W=c.width=innerWidth;H=c.height=innerHeight};size();addEventListener('resize',size);
+function boom(px,py){if(calm)return;const k=col[Math.random()*col.length|0];for(let i=0;i<70;i++){const a=R(0,6.29),v=R(1,7);sparks.push({x:px,y:py,dx:Math.cos(a)*v,dy:Math.sin(a)*v,l:1,k:i%5?k:'#fff'})}}
+function show(n){for(let i=0;i<n;i++)setTimeout(()=>boom(R(.1,.9)*W,R(.08,.5)*H),i*280)}
+document.getElementById('seal').onclick=()=>{if(env.classList.contains('go'))return;env.classList.add('go');setTimeout(()=>{env.classList.add('open');open=true;reveal();show(7)},calm?0:900)};
+for(let i=0;i<34;i++)petals.push({x:R(0,1),y:R(-1,0),s:R(5,11),v:R(.6,1.8),p:R(0,6),k:['#d99095','#f2c8bf','#c98591','#f7e4d3'][i%4]});
+for(let i=0;i<14;i++)lamps.push({x:R(0,1),y:R(0,1.4),s:R(8,18),v:R(.3,.9),p:R(0,6)});
+addEventListener('pointerdown',e=>{if(open&&!e.target.closest('input,select,textarea,button,a'))boom(e.clientX,e.clientY)});
+new MutationObserver(()=>{if(/Thank|شكر/.test(document.getElementById('st').textContent))show(12)}).observe(document.getElementById('st'),{childList:true});
+let n=0;function frame(t){x.clearRect(0,0,W,H);const night=Math.max(0,scrollY/(document.body.scrollHeight-H||1)*2-1);
+if(night>0){x.globalAlpha=night;for(const l of lamps){l.y-=l.v/H;if(l.y<-.1)l.y=1.1;const px=l.x*W+Math.sin(t/900+l.p)*20,py=l.y*H;x.shadowColor='#ffb347';x.shadowBlur=25;x.fillStyle='#ffc46b';x.beginPath();x.roundRect(px-l.s/2,py-l.s*.7,l.s,l.s*1.4,l.s*.4);x.fill()}x.shadowBlur=0;
+if(!shoot&&Math.random()<.012)shoot={x:R(.3,1)*W,y:R(0,.3)*H,l:1};if(shoot){x.strokeStyle='#fff';x.lineWidth=2;x.globalAlpha=shoot.l*night;x.beginPath();x.moveTo(shoot.x,shoot.y);x.lineTo(shoot.x+90,shoot.y-40);x.stroke();shoot.x-=14;shoot.y+=6;if((shoot.l-=.025)<0)shoot=null}
+if(open&&++n%90==0)boom(R(.1,.9)*W,R(.05,.35)*H)}
+x.globalAlpha=.85;for(const p of petals){p.y+=p.v/H;if(p.y>1.05)p.y=-.05;x.fillStyle=p.k;x.beginPath();x.ellipse(p.x*W+Math.sin(t/700+p.p)*35,p.y*H,p.s,p.s*.55,t/600+p.p,0,7);x.fill()}
+sparks=sparks.filter(s=>s.l>0);for(const s of sparks){s.x+=s.dx;s.y+=s.dy;s.dy+=.07;s.dx*=.98;s.l-=.014;x.globalAlpha=Math.max(0,s.l);x.fillStyle=s.k;x.beginPath();x.arc(s.x,s.y,2.6,0,7);x.fill()}
+x.globalAlpha=1;requestAnimationFrame(frame)}if(!calm)requestAnimationFrame(frame)})();
 </script></body></html>
